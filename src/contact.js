@@ -10,7 +10,7 @@ function generateContact(){
 
     const lines = [
         "35 Industriel St, The Nation, ON K0A 1M0",
-        "+1(613) 764-5329",
+        "+1 (613) 764 - 5329",
         "Monday - Friday   8 a.m. - 4 p.m.",
         "Saturday   9 a.m. - 12 p.m.",
         "Sunday   Closed",

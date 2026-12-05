@@ -56,3 +56,8 @@ nav > button:active {
   font-style: normal;
   font-size: 40px;
 }
+
+#content{
+    text-align: center;
+}
+
